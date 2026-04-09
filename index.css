@@ -1,0 +1,167 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Mudando o Corpo do html para ficar mais ajeitado*/
+body {
+  font-family: Arial;
+  background: #FAF5FF;
+  color: #1E1B4B;
+}
+
+/* arrumando o Header para ficar de uma forma mais agradável ao usuario deixando ele mais alihado */
+header {
+  background: #9333EA;
+  color: white;
+  padding: 20px;
+  
+   display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+header img {
+  width: 50px;
+}
+
+/* arrumando Menu pra ficar mais bonito */
+nav ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+nav li {
+  display: inline;
+  margin: 0 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #22D3EE;
+}
+
+/* Minha pessoa arrumendo topico sobre informações sobre mim */
+#MinhaPessoa {
+  background: #9333EA;
+  color: white;
+  padding: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.pessoa-texto {
+  max-width: 400px;
+}
+
+#MinhaPessoa h2 {
+  margin-bottom: 10px;
+  color: #FAF5FF;
+}
+
+#MinhaPessoa img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Botões dentro do sobre mim que arrumei para que fique nu formato parecido com o do professor */
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #F97316;
+  color: white;
+  cursor: pointer; /* muda o mouse para "mãozinha" quando passa em cima - visto no site em que professor passou na aula */
+}
+
+button:hover {
+  background: #22D3EE; /* efeito ao passar o mouse no menu */
+}
+
+/* Seções dentro do codigo */
+section {
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+}
+
+h2 {
+  color: #9333EA;
+  margin-bottom: 10px;
+}
+
+/* Habilidades - estilisando os cards em forma de lista para ficar mais bonito dentro do portifolio */
+.cards {
+  margin-top: 10px;
+}
+
+.card {
+  background: #FAF5FF;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.card:hover {
+  border-color: #22D3EE;
+}
+
+/* Projetos - estilizando os artigos em forma de lista para ficar mais bonito dentro do portifolio */
+#projetos article {
+  background: #FAF5FF;
+  padding: 10px;
+  margin-top: 10px;
+  border-left: 4px solid #F97316;
+}
+
+#projetos article:hover {
+  border-left: 4px solid #22D3EE;
+}
+
+/* Experiência - estilizando os paragrafos para ficar organizado no topico experiencias */
+#experiencia p {
+  margin-bottom: 5px;
+}
+
+/* Footer - estilisado o rodapé para ficar em um backgroud de cor diferente e dar destaque ao finalda pagina */
+footer {
+  background: #1E1B4B;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+footer ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+footer li {
+  display: inline;
+  margin: 0 10px;
+}
+
+footer a {
+  color: #22D3EE;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #F97316;
+}
