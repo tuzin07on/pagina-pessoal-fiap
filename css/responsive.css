@@ -1,0 +1,26 @@
+@media (max-width: 768px) {
+
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav li {
+    display: block;
+    margin: 5px 0;
+  }
+
+  #MinhaPessoa {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .form, .info {
+    width: 100%;
+    display: block;
+  }
+
+  section {
+    width: 95%;
+  }
+}
