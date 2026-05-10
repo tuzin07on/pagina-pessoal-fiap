@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte-padrao);
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+section {
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 6px;
+}
+
+h2 {
+  color: var(--cor-primaria);
+  margin-bottom: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: var(--cor-destaque);
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--cor-secundaria);
+}
+
+/* Cards - deixando eles interativos e mais bonitos */
+.card {
+  background: var(--cor-fundo);
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #ddd;
+}
+
+.card:hover {
+  border-color: var(--cor-secundaria);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#MinhaPessoa {
+  background: var(--cor-primaria);
+  color: white;
+  padding: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* muda aqui */
+  gap: 40px;
+}
+
+/* Minha pessoa - garante que o texto não fique gigante */
+.pessoa-texto {
+  max-width: 500px;
+}
+
+/* Minha pessoa - imagem alinhada */
+#MinhaPessoa img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* Accordion interativo - colocando ele em um formato mais bonito*/
+.accordion-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  background: var(--cor-destaque);
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.accordion-content {
+  display: none;
+}
+
+#topBtn {
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+
+  background: var(--cor-primaria);
+  color: white;
+  border: none;
+  padding: 22px 25px;
+  font-size: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+
+  display: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+#topBtn:hover {
+  background: var(--cor-destaque);
+}
