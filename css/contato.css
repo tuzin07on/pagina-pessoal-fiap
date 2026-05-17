@@ -1,0 +1,53 @@
+#contato h2 {
+  margin-left: 10%;
+}
+
+.box {
+  width: 80%;
+  margin: auto;
+}
+
+.form, .info {
+  width: 45%;
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  display: inline-block;
+  vertical-align: top;
+  margin: 10px;
+  border: 1px solid #ddd;
+}
+
+.form h3, .info h3 {
+  color: var(--cor-primaria);
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.form textarea {
+  resize: none;
+}
+
+.form button {
+  width: 100%;
+}
+
+.info a {
+  background: var(--cor-primaria);
+  color: white;
+  padding: 5px;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-right: 5px;
+}
+
+.info a:hover {
+  background: var(--cor-secundaria);
+}
